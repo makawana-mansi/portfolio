@@ -747,6 +747,17 @@ button:hover {
 /* ========================= */
 /* Responsive Design */
 /* ========================= */
+@media (max-width: 1496px) {
+    .skills-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        width: 87%;
+        margin: 10px 10px 0px 86px;
+
+    }
+}
 
 @media (max-width: 1024px) {
 
@@ -850,7 +861,30 @@ button:hover {
     margin: 0px auto;
     display: block;
 } */
+@media (max-width:1081px) {
 
+    .exp-card,
+    .contact-card {
+        margin: 0 20px 0 94px;
+    }
+
+
+    .skills-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        width: 103%;
+        margin: 10px 10px 0px 20px;
+
+    }
+}
+
+@media (max-width:1010px) {
+    .link1 {
+        margin: 8% 0 0 35%;
+    }
+}
 
 @media (max-width:768px) {
 
@@ -911,6 +945,15 @@ button:hover {
     #footer h2 {
         margin-left: 0;
         font-size: 30px;
+    }
+
+    .skills-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        width: 61%;
+        margin: 10px 10px 0px 97px;
     }
 }
 
