@@ -4,538 +4,991 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    <meta name="description"
+        content="Mansi Makawana — Frontend Developer & AI Enthusiast from Palitana, Gujarat, India. BCA student with live production experience in React.js, JavaScript, Tailwind CSS, PHP, MySQL, and AI-powered web applications.">
+    <meta name="keywords"
+        content="Mansi Makawana, Frontend Developer, AI Web Developer, React.js, JavaScript, Tailwind CSS, PHP, MySQL, Portfolio, Palitana, Gujarat">
+    <meta name="author" content="Mansi Makawana">
+    <meta property="og:title" content="Mansi Makawana | Frontend Developer & AI Enthusiast">
+    <meta property="og:description"
+        content="Modern Frontend Developer & AI Enthusiast portfolio showcasing live production experience, React.js apps, and responsive web projects.">
+    <meta property="og:type" content="website">
+    <title>Mansi Makawana | Frontend Developer &amp; AI Enthusiast</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
         rel="stylesheet">
-    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+    <!-- Ambient Background Glows -->
+    <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="nav-logo" aria-label="Mansi Makawana Home">
+                <span class="logo-mark">&lt;M/&gt;</span>
+                <span class="logo-text">Mansi<span class="accent-dot">.</span></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <a href="Resume.pdf" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-sm btn-outline nav-resume">
+                    Resume
+                </a>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
     </header>
+
     <main>
-        <section id="home">
-            <div class="main1">
-                <div class="hero">
-                    <h3 class="contact-title">👋 Hi, I'm</h3>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <div class="hero-badge">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>Open to Frontend &amp; AI Web Opportunities</span>
+                    </div>
 
-                    <h1 class="h1">Mansi Makawana</h1>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Mansi Makawana</span>
+                    </h1>
 
-                    <h2 class="h2">Frontend Developer & Web Developer</h2>
+                    <h2 class="hero-headline">
+                        Frontend Developer &amp; AI Enthusiast
+                        <span class="typed-wrapper" aria-live="polite">
+                            <span class="typed-separator">|</span>
+                            <span id="typed-text" class="typed-text"></span><span class="typed-cursor"
+                                aria-hidden="true">|</span>
+                        </span>
+                    </h2>
 
-                    <p class="p1">
-                        Passionate Frontend & Web Developer and BCA student. I create responsive, user-friendly, and
-                        modern websites using HTML, CSS, JavaScript, Bootstrap, and PHP. I enjoy building clean,
-                        responsive web applications and continuously learning new web technologies.
+                    <p class="hero-description">
+                        BCA student from Palitana, Gujarat, crafting modern, responsive web interfaces with
+                        <strong>React.js</strong>, <strong>JavaScript</strong>, and <strong>Tailwind CSS</strong> —
+                        with hands-on experience shipping real code on live production platforms and AI-powered
+                        recruitment features.
                     </p>
 
-                    <a class="res link" href="Resume.pdf" target="_blank">View Resume</a>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Contact Me</span>
+                        </a>
+                        <a href="Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                            <span>Resume</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                <polyline points="15 3 21 3 21 9"></polyline>
+                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                            </svg>
+                        </a>
+                    </div>
 
-                    <a class="con link" href="#contact">Contact Me</a>
+                    <div class="hero-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Location</span>
+                            <span class="meta-value">Palitana, Gujarat, India</span>
+                        </div>
+                        <div class="meta-divider" aria-hidden="true"></div>
+                        <div class="meta-item">
+                            <span class="meta-label">Education</span>
+                            <span class="meta-value">BCA (2024–2027)</span>
+                        </div>
+                        <div class="meta-divider" aria-hidden="true"></div>
+                        <div class="meta-item">
+                            <span class="meta-label">Focus</span>
+                            <span class="meta-value">Frontend &amp; AI Web Apps</span>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="pic">
-                    <img src="img1.png" alt="photo" width="300px">
-                </div>
-            </div>
-
-        </section>
-
-        <section id="about">
-            <div class="main2">
-                <div class="pic">
-                    <img class="img1" src="img1.png" alt="photo" width="300px">
-                </div>
-                <div class="hero1">
-                    <h1 class="contact-title">AboutMe</h1>
-                    <h3 class="p2">Frontend & Web Developer | BCA Student</h3>
-
-                    <p class="p2">
-                        I'm Mansi Makawana, a Frontend & Web Developer and BCA student passionate
-                        about building responsive, modern, and user-friendly websites.
-                    </p>
-
-                    <p class="p2">
-                        Skilled in HTML, CSS, JavaScript, Bootstrap, and PHP, with hands-on
-                        experience through real-world projects and internships.
-                    </p>
-
-                    <h3 class="ab"> 🎓 BCA Student </h3>
-                    <h3 class="ab">💻 Frontend & Web Developer</h3>
-                    <h3 class="ab">📍 Gujarat </h3>
-                    <h3 class="ab"> 📧 Email </h3>
-                    <a href="#contact" class="link1">Let's Talk</a>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills">
-            <h2 class="contact-title">My Skills</h2>
-            <p class="p2">
-                Technologies and tools I use to build modern and responsive websites.
-            </p>
-            <div class="skills-container">
-                <div class="skill-card">
-                    <h3>🌐 HTML5</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>🎨 CSS3</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>⚡ JavaScript</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>🅱️ Bootstrap</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>🐘 PHP</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>💻 C</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>⚙️ C++</h3>
-                </div>
-
-                <div class="skill-card">
-
-                    <h3>🐙 Git</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>📂 GitHub</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>📱 Responsive Design</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>🌍 Web Development</h3>
+                <div class="hero-visual reveal">
+                    <div class="profile-frame">
+                        <div class="profile-glow" aria-hidden="true"></div>
+                        <div class="profile-ring" aria-hidden="true"></div>
+                        <img src="img1.png" alt="Mansi Makawana - Frontend Developer" class="profile-img" width="360"
+                            height="360">
+                        <div class="floating-chip chip-top">
+                            <span class="chip-icon">⚡</span>
+                            <span>React.js &amp; Modern UI</span>
+                        </div>
+                        <div class="floating-chip chip-bottom">
+                            <span class="chip-icon">🤖</span>
+                            <span>AI Web Integration</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="projects">
-            <h2 class="contact-title">My Projects</h2>
-
-            <p class="p2">Here are some of my frontend development projects.</p>
-            <div class="project-container">
-
-                <div class="project-card skill-card">
-
-                    <img src="imgg1.jpg" alt="QR Code" width="300px">
-
-                    <h3>QR Code Component</h3>
-
-                    <p>
-                        Responsive QR Code page built using HTML and CSS.
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Building Clean, Fast &amp; Intelligent Web Experiences</h2>
+                    <p class="section-subtitle">
+                        Combining strong frontend fundamentals with real-world production experience.
                     </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/Qrcode-component/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/Qrcode-component">GitHub</a>
                 </div>
 
-                <div class="project-card skill-card">
+                <div class="about-grid">
+                    <div class="about-card glass-card reveal">
+                        <p class="about-lead">
+                            I'm <strong>Mansi Makawana</strong>, a dedicated <strong>BCA student (2024–2027)</strong>
+                            and <strong>Frontend &amp; AI Web Developer</strong> based in Palitana, Gujarat, India.
+                        </p>
+                        <p>
+                            I specialize in building responsive, accessible, and visually polished web applications
+                            using <strong>HTML5, CSS3, JavaScript, React.js, and Tailwind CSS</strong>, alongside
+                            backend experience in <strong>PHP and MySQL</strong>. Currently, I am expanding my
+                            full-stack capabilities with <strong>Node.js, Express.js, and MongoDB</strong>.
+                        </p>
+                        <p>
+                            Beyond academic projects, I have gained hands-on industry experience working directly on
+                            a <strong>live production platform at JustJobsHR</strong>—implementing real code changes,
+                            improving modules, and contributing to AI-based candidate matching and screening features—as
+                            well as designing responsive hospitality websites at <strong>OpalStays Private
+                                Limited</strong>.
+                        </p>
+                        <div class="about-cta">
+                            <a href="#contact" class="btn btn-primary btn-sm">Let's Connect</a>
+                            <a href="https://github.com/makawana-mansi" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-ghost btn-sm">GitHub Profile</a>
+                        </div>
+                    </div>
 
-                    <img src="img2.jpg" alt="Product-preview-card-component" width="300px">
-
-                    <h3>Product preview card component</h3>
-
-                    <p>
-                        Responsive Product preview card component page built using HTML and CSS.
-                    </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/Product-preview-card-component/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/Product-preview-card-component">GitHub</a>
-                </div>
-
-                <div class="project-card skill-card">
-
-                    <img src="img5.jpg" alt="single-price-grid-component-master" width="300px">
-
-                    <h3>Single price grid component master</h3>
-
-                    <p>
-                        Responsive single price grid component master page built using HTML and CSS.
-                    </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/single-price-grid-component-master/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/single-price-grid-component-master">GitHub</a>
-                </div>
-
-                <div class="project-card skill-card">
-
-                    <img src="img4.jpg" alt="order-summary-component" width="300px">
-
-                    <h3>Order summary component</h3>
-
-                    <p>
-                        Responsive order summary component page built using HTML and CSS.
-                    </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/order-summary-component/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/order-summary-component">GitHub</a>
-                </div>
-                <div class="project-card skill-card">
-
-                    <img src="img3.jpg" alt="Results-summary-component" width="300px">
-
-                    <h3>Results summary component</h3>
-
-                    <p>
-                        Responsive Results summary component page built using HTML and CSS.
-                    </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/Results-summary-component/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/Results-summary-component">GitHub</a>
-                </div>
-
-
-                <div class="project-card skill-card">
-
-                    <img src="img6.jpg" alt="four-card-feature-section-master" width="300px">
-
-                    <h3>Four card feature section master</h3>
-
-                    <p>
-                        Responsive four card feature section master page built using HTML and CSS.
-                    </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/social-proof-section-master/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/four-card-feature-section-master">GitHub</a>
-                </div>
-
-                <div class="project-card skill-card">
-
-                    <img src="img7.jpg" alt="social-proof-section-master" width="300px">
-
-                    <h3>Social proof section masterr</h3>
-
-                    <p>
-                        Responsive social proof section master page built using HTML and CSS.
-                    </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/four-card-feature-section-master/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/social-proof-section-master">GitHub</a>
-                </div>
-
-
-                <div class="project-card skill-card">
-
-                    <img src="img10.jpg" alt="stats-preview-card-component-main " width="
-                                300px">
-
-                    <h3>Stats preview card component main </h3>
-
-                    <p>
-                        Responsive stats-preview-card-component-main page built using
-                        HTML and CSS.
-                    </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/stats-preview-card-component-main/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/stats-preview-card-component-main">GitHub</a>
-                </div>
-
-                <div class="project-card skill-card">
-
-                    <img src="img11.jpg" alt="blog-preview-card-main " width="
-                                300px">
-
-                    <h3>Blog preview card main </h3>
-
-                    <p>
-                        Responsive blog preview card main page built using
-                        HTML and CSS.
-                    </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/blog-preview-card-main/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/blog-preview-card-main">GitHub</a>
-
-                </div>
-                <div class="project-card skill-card">
-
-                    <img src="img8.jpg" alt="huddle-landing-page-with-single-introductory-section-master" width="
-                                300px">
-
-                    <h3>Huddle landing page with single introductory section master</h3>
-
-                    <p>
-                        Responsive huddle landing page with single introductory section masterpage built using
-                        HTML and CSS.
-                    </p>
-
-                    <h4>HTML | CSS</h4>
-                    <br><br>
-                    <a class="link1"
-                        href="https://makawana-mansi.github.io/frontendmentor-projects/huddle-landing-page-with-single-introductory-section-master/">Live
-                        Demo</a>
-                    <br><br>
-                    <a class="lin link1"
-                        href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/huddle-landing-page-with-single-introductory-section-master">GitHub</a>
+                    <div class="about-highlights reveal">
+                        <div class="highlight-card glass-card">
+                            <div class="highlight-icon">🚀</div>
+                            <h3>Live Production Experience</h3>
+                            <p>Implementing real code changes, bug fixes, and feature updates directly on JustJobsHR's
+                                live platform.</p>
+                        </div>
+                        <div class="highlight-card glass-card">
+                            <div class="highlight-icon">🤖</div>
+                            <h3>AI-Driven Web Features</h3>
+                            <p>Contributing to AI-based candidate matching and screening workflows using modern web
+                                technologies.</p>
+                        </div>
+                        <div class="highlight-card glass-card">
+                            <div class="highlight-icon">🎨</div>
+                            <h3>Responsive UI Craft</h3>
+                            <p>Designing clean, mobile-first interfaces for hospitality brands, SaaS-style apps, and
+                                interactive web tools.</p>
+                        </div>
+                        <div class="highlight-card glass-card">
+                            <div class="highlight-icon">🎓</div>
+                            <h3>Continuous Learner</h3>
+                            <p>Pursuing BCA (2024–2027) while actively learning Node.js, Express.js, MongoDB, and
+                                Prompt Engineering.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
-
         </section>
 
-        <section id="experience">
-
-            <h2 class="contact-title">Experience</h2>
-            <div class="exp-card">
-
-                <br>
-                <h2>💼Frontend Developer Intern</h2>
-                <br><br>
-                <h4 class="left"><strong>Company :</strong>🏢 OpalStays Private Limited</h4>
-
-                <p class="left"> <strong>Duration:</strong>📅 June 2026 – Present</p>
-                <p class="left"><strong>Mode :</strong>💻 Remote Internship</p>
-                <div class="expc">
-                    <div class="expc-card">
-                        <p>Built responsive web pages.</p>
-                    </div>
-
-                    <div class="expc-card">
-                        <p>Worked with HTML, CSS and JavaScript.</p>
-                    </div>
-                    <div class="expc-card">
-                        <p>Fixed UI and responsive issues.</p>
-                    </div>
-                    <div class="expc-card">
-                        <p>Developed modern frontend components.</p>
-                    </div>
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Technical Stack</span>
+                    <h2 class="section-title">Skills &amp; Technologies</h2>
+                    <p class="section-subtitle">
+                        Tools, frameworks, and technologies I use to design, build, and ship modern web applications.
+                    </p>
                 </div>
 
-                <div class="last">
-                    <span>🌐 HTML5</span>
-                    <span>🎨 CSS3</span>
-                    <span>⚡ JavaScript</span>
-                    <span>🅱️ Bootstrap</span>
-                    <span>🐘 PHP</span>
-                    <span>🌿 Git</span>
-                    <span>📂 GitHub</span>
-                </div>
+                <div class="skills-grid">
+                    <div class="skill-category glass-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon">💻</span>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-pill">HTML5</span>
+                            <span class="skill-pill">CSS3</span>
+                            <span class="skill-pill">JavaScript</span>
+                            <span class="skill-pill">React.js</span>
+                        </div>
+                    </div>
 
-                <a href="#projects" class="exp-btn">View My Projects →</a>
+                    <div class="skill-category glass-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon">🎨</span>
+                            <h3>Styling &amp; Layout</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-pill">Tailwind CSS</span>
+                            <span class="skill-pill">Responsive Design</span>
+                            <span class="skill-pill">Flexbox</span>
+                            <span class="skill-pill">CSS Grid</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon">🗄️</span>
+                            <h3>Backend</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-pill">PHP</span>
+                            <span class="skill-pill">MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon">🌱</span>
+                            <h3>Currently Learning</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-pill pill-learning">Node.js</span>
+                            <span class="skill-pill pill-learning">Express.js</span>
+                            <span class="skill-pill pill-learning">MongoDB</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon">🛠️</span>
+                            <h3>Tools &amp; APIs</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-pill">Git</span>
+                            <span class="skill-pill">GitHub</span>
+                            <span class="skill-pill">VS Code</span>
+                            <span class="skill-pill">REST APIs</span>
+                            <span class="skill-pill">Axios</span>
+                            <span class="skill-pill">Fetch API</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal">
+                        <div class="skill-cat-header">
+                            <span class="skill-cat-icon">🤖</span>
+                            <h3>AI &amp; Modern Workflows</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-pill pill-ai">AI-Assisted Development</span>
+                            <span class="skill-pill pill-ai">AI Feature Integration</span>
+                            <span class="skill-pill pill-ai">Prompt Engineering (Learning)</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-
         </section>
 
-        <section id="education">
-
-            <h1 class="contact-title">Education</h1>
-
-            <div class="exp-card edu-card">
-
-                <h2>🎓 Bachelor of Computer Applications (BCA)</h2>
-
-                <p><strong>🏫 College :</strong> Smt. K. S. Kapashi BCA College, Palitana</p>
-
-                <p><strong>📅 Year :</strong> 2024 - Present</p>
-
-                <p><strong>📚 University :</strong> Maharaja Krishnakumarsinhji Bhavnagar University</p>
-
-                <div class="edu-details">
-
-                    <div class="detail-card">
-                        <p>📖 Building a strong foundation in Web Development using HTML5, CSS3, JavaScript, PHP, and
-                            C++.</p>
-                    </div>
-
-                    <div class="detail-card">
-                        <p>💻 Developing responsive and user-friendly websites.</p>
-                    </div>
-
-                    <div class="detail-card">
-                        <p>🚀 Working on real-world frontend and web development projects.</p>
-                    </div>
-
-                    <div class="detail-card">
-                        <p>🎯 Goal: Become a Full Stack Web Developer.</p>
-                    </div>
-
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Career Journey</span>
+                    <h2 class="section-title">Internship Experience</h2>
+                    <p class="section-subtitle">
+                        Real-world production development and frontend engineering experience.
+                    </p>
                 </div>
 
-                <div class="subjects">
-                    <span>🌐 HTML</span>
-                    <span>🎨 CSS</span>
-                    <span>⚡ JavaScript</span>
-                    <span>🅱️ Bootstrap</span>
-                    <span>🐘 PHP</span>
-                    <span>☕ Java</span>
-                    <span>🗄️ SQL</span>
-                    <span>💻 C</span>
-                    <span>⚙️ C++</span>
-                    <span>🌿 Git</span>
-                    <span>📂 GitHub</span>
-                </div>
+                <div class="timeline">
+                    <!-- JustJobsHR -->
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-top">
+                                <div>
+                                    <div class="timeline-badges">
+                                        <span class="badge badge-primary">Live Production Project</span>
+                                        <span class="badge badge-outline">6 Months</span>
+                                    </div>
+                                    <h3 class="timeline-role">AI &amp; Web Developer Intern</h3>
+                                    <p class="timeline-company">JustJobsHR</p>
+                                </div>
+                                <span class="timeline-date">Started 11 December 2026</span>
+                            </div>
 
+                            <p class="timeline-summary">
+                                Working directly on a <strong>live production recruitment platform</strong>,
+                                implementing real code changes on the live website and contributing to AI-powered
+                                hiring workflows.
+                            </p>
+
+                            <ul class="timeline-list">
+                                <li>Working on AI-related recruitment platform features.</li>
+                                <li>Working directly on a live production project and implementing code changes on the
+                                    live website.</li>
+                                <li>Developing and improving existing modules with PHP, MySQL, and JavaScript.</li>
+                                <li>Fixing bugs and testing functionalities across production workflows.</li>
+                                <li>Contributing to AI-based candidate matching and screening features.</li>
+                            </ul>
+
+                            <div class="timeline-tech">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>JavaScript</span>
+                                <span>AI Matching &amp; Screening</span>
+                                <span>Live Production</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- OpalStays -->
+                    <article class="timeline-item reveal">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-card glass-card">
+                            <div class="timeline-top">
+                                <div>
+                                    <div class="timeline-badges">
+                                        <span class="badge badge-secondary">Frontend Internship</span>
+                                        <span class="badge badge-outline">Remote</span>
+                                    </div>
+                                    <h3 class="timeline-role">Frontend Developer Intern</h3>
+                                    <p class="timeline-company">OpalStays Private Limited</p>
+                                </div>
+                                <span class="timeline-date">25 June 2026 – 13 September 2026</span>
+                            </div>
+
+                            <p class="timeline-summary">
+                                Focused on designing and developing responsive villa and hospitality websites with
+                                clean UI and cross-device compatibility.
+                            </p>
+
+                            <ul class="timeline-list">
+                                <li>Website design and frontend development for hospitality brands.</li>
+                                <li>Villa and hospitality website development (Aura Villas, My Villas 3, Villa Mia Goa).
+                                </li>
+                                <li>Responsive website improvements across mobile, tablet, and desktop viewports.</li>
+                            </ul>
+
+                            <div class="timeline-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Responsive Design</span>
+                                <span>UI Development</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
-
         </section>
-        <section id="contact">
 
-            <h1 class="contact-title">Contact Me</h1>
-
-            <div class="contact-card">
-
-                <h2>Let's Connect 🤝</h2>
-
-                <p>📞 +91 9316009175</p>
-
-                <p>📧mansimakawana67@gmail.com</p>
-
-                <p>📍 Gujarat, India</p>
-
-                <p>
-                    💼 LinkedIn :
-                    <a href="https://www.linkedin.com/in/mansi-makawana-606b6b386" target="_blank">
-                        View Profile
-                    </a>
-                </p>
-
-                <p>
-                    💻 GitHub :
-                    <a href="https://github.com/makawana-mansi" target="_blank">
-                        View Profile
-                    </a>
-                </p>
-
-                <h3 class="github-title">💻 My GitHub Projects</h3>
-
-                <div class="github-links">
-                    <a href="https://github.com/makawana-mansi/Frontend-Internship" target="_blank">
-                        Internship work
-                    </a>
-
-                    <a href="https://github.com/makawana-mansi/frontendmentor-projects" target="_blank">
-                        Frontend Mentor
-                    </a>
-
-                    <a href="https://github.com/makawana-mansi/Interview-Preparation-Quiz-" target="_blank">
-                        MCQ Quiz
-                    </a>
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">
+                        A collection of React applications, responsive villa websites, and Frontend Mentor UI
+                        components.
+                    </p>
                 </div>
 
-                <form>
+                <!-- Project Filter Tabs -->
+                <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+                    <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                    <button class="filter-btn" data-filter="react" role="tab" aria-selected="false">React &amp;
+                        JS</button>
+                    <button class="filter-btn" data-filter="villa" role="tab" aria-selected="false">Villa
+                        Websites</button>
+                    <button class="filter-btn" data-filter="ui" role="tab" aria-selected="false">UI Components</button>
+                </div>
 
-                    <input type="text" placeholder="Your Name" required>
+                <div class="projects-grid">
+                    <!-- 1. My Villas 3 -->
+                    <article class="project-card glass-card reveal" data-category="villa">
+                        <div class="project-thumb">
+                            <img src="assets/projects/image1.png" alt="My Villas 3" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <span class="thumb-badge">Hospitality</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>My Villas 3</h3>
+                            <p>Modern hospitality website with responsive property sections, gallery layout, and
+                                mobile-first navigation.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/my-villas-3/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
 
-                    <input type="email" placeholder="Your Email" required>
+                    <!-- 2. Aura Villas -->
+                    <article class="project-card glass-card reveal" data-category="villa">
+                        <div class="project-thumb">
+                            <img src="assets/projects/image2.png" alt="Aura Villas" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <span class="thumb-badge">Hospitality</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Aura Villas</h3>
+                            <p>Responsive luxury villa website designed and developed during my frontend internship at
+                                OpalStays.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Responsive</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/Aura-villas/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
 
-                    <textarea rows="5" placeholder="Your Message"></textarea>
+                    <!-- 3. Luxury Villa Website -->
+                    <article class="project-card glass-card reveal" data-category="villa">
+                        <div class="project-thumb">
+                            <img src="assets/projects/image3.png" alt="Luxury Villa Website" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <span class="thumb-badge">Hospitality</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Luxury Villa Website</h3>
+                            <p>Responsive luxury villa showcase website featuring clean layout, property highlights,
+                                and smooth navigation.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/luxury-villa-website/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
 
-                    <button type="submit">Send Message</button>
+                    <!-- 4. Interview Preparation Quiz -->
+                    <article class="project-card glass-card reveal" data-category="react">
+                        <div class="project-thumb">
+                            <img src="assets/projects/image4.png" alt="Interview Preparation Quiz" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <span class="thumb-badge">Web App</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Interview Preparation Quiz</h3>
+                            <p>Interactive MCQ quiz web application for interview preparation with instant feedback and
+                                score tracking.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/Interview-Preparation-Quiz-/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/Interview-Preparation-Quiz-" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
 
-                </form>
+                    <!-- 5. Villa Mia Goa -->
+                    <article class="project-card glass-card reveal" data-category="villa">
+                        <div class="project-thumb">
+                            <img src="assets/projects/image5.png" alt="Villa Mia Goa" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <span class="thumb-badge">Hospitality</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Villa Mia Goa</h3>
+                            <p>Responsive Goa villa showcase website featuring clean typography, amenities layout, and
+                                cross-device polish.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/villa-mia-goa/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
 
+                    <!-- 6. React Job Cards -->
+                    <article class="project-card glass-card reveal" data-category="react">
+                        <div class="project-thumb">
+                            <img src="assets/projects/image6.png" alt="React Job Cards" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <span class="thumb-badge">React App</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>React Job Cards</h3>
+                            <p>Clean job listing interface displaying role details, company tags, and interactive
+                                filtering built with React.</p>
+                            <div class="project-stack">
+                                <span>React.js</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://picsum-image.netlify.app/" target="_blank" rel="noopener noreferrer"
+                                    class="btn btn-sm btn-primary">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 7. Movie Explorer -->
+                    <article class="project-card glass-card reveal" data-category="react">
+                        <div class="project-thumb">
+                            <img src="assets/projects/image7.png" alt="Movie Explorer" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <span class="thumb-badge">React &amp; API</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Movie Explorer</h3>
+                            <p>Interactive movie discovery app with search, filtering, and dynamic movie details fetched
+                                via REST API.</p>
+                            <div class="project-stack">
+                                <span>React.js</span>
+                                <span>JavaScript</span>
+                                <span>REST API</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://movie-explorer-mansi.netlify.app/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 8. Product Cards App -->
+                    <article class="project-card glass-card reveal" data-category="react">
+                        <div class="project-thumb">
+                            <img src="assets/projects/image8.png" alt="Product Cards App" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <span class="thumb-badge">React App</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Product Cards App</h3>
+                            <p>Modern e-commerce product showcase featuring reusable card components, pricing, and
+                                responsive grid layout.</p>
+                            <div class="project-stack">
+                                <span>React.js</span>
+                                <span>Tailwind CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://product-cards-app.netlify.app/" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 9. React Image Gallery
+                    <article class="project-card glass-card reveal" data-category="react">
+                        <div class="project-thumb">
+                            <img src="assets/projects/image9.png" alt="React Image Gallery" loading="lazy"
+                                onerror="this.style.display='none'">
+                            <span class="thumb-badge">React App</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>React Image Gallery</h3>
+                            <p>Responsive image gallery application with dynamic grid rendering, search, and smooth
+                                hover previews.</p>
+                            <div class="project-stack">
+                                <span>React.js</span>
+                                <span>Fetch API</span>
+                                <span>Responsive UI</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/makawana-mansi/image-gallery" target="_blank"
+                                    rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article> -->
+
+                    <!-- Existing Frontend Mentor Projects (Preserved with exact screenshots & URLs) -->
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="imgg1.jpg" alt="QR Code Component" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>QR Code Component</h3>
+                            <p>Responsive QR Code component page built using semantic HTML5 and CSS3.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/Qrcode-component/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/Qrcode-component"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="img2.jpg" alt="Product Preview Card Component" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>Product Preview Card</h3>
+                            <p>Responsive product preview card component built using HTML5 and CSS3.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/Product-preview-card-component/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/Product-preview-card-component"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="img5.jpg" alt="Single Price Grid Component" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>Single Price Grid</h3>
+                            <p>Responsive single price grid component built using HTML5 and CSS Grid.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/single-price-grid-component-master/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/single-price-grid-component-master"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="img4.jpg" alt="Order Summary Component" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>Order Summary Component</h3>
+                            <p>Responsive order summary card component built using HTML5 and CSS3.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/order-summary-component/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/order-summary-component"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="img3.jpg" alt="Results Summary Component" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>Results Summary Component</h3>
+                            <p>Responsive results summary component built using HTML5 and CSS3.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/Results-summary-component/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/Results-summary-component"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="img6.jpg" alt="Four Card Feature Section" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>Four Card Feature Section</h3>
+                            <p>Responsive four card feature section layout built using HTML5 and CSS Grid.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/four-card-feature-section-master/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/four-card-feature-section-master"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="img7.jpg" alt="Social Proof Section" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>Social Proof Section</h3>
+                            <p>Responsive social proof section with ratings and testimonials built with HTML5 and CSS3.
+                            </p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/social-proof-section-master/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/social-proof-section-master"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="img10.jpg" alt="Stats Preview Card Component" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>Stats Preview Card</h3>
+                            <p>Responsive stats preview card component built using HTML5 and CSS3.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/stats-preview-card-component-main/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/stats-preview-card-component-main"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="img11.jpg" alt="Blog Preview Card" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>Blog Preview Card</h3>
+                            <p>Responsive blog preview card component built using HTML5 and CSS3.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/blog-preview-card-main/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/blog-preview-card-main"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card glass-card reveal" data-category="ui">
+                        <div class="project-thumb">
+                            <img src="img8.jpg" alt="Huddle Landing Page" loading="lazy">
+                        </div>
+                        <div class="project-body">
+                            <h3>Huddle Landing Page</h3>
+                            <p>Responsive Huddle landing page with single introductory section built using HTML5 and
+                                CSS3.</p>
+                            <div class="project-stack">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://makawana-mansi.github.io/frontendmentor-projects/huddle-landing-page-with-single-introductory-section-master/"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live
+                                    Demo</a>
+                                <a href="https://github.com/makawana-mansi/frontendmentor-projects/tree/main/huddle-landing-page-with-single-introductory-section-master"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
+        </section>
 
+        <!-- Education Section -->
+        <section id="education" class="education section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Academic Background</span>
+                    <h2 class="section-title">Education</h2>
+                </div>
+
+                <div class="education-card glass-card reveal">
+                    <div class="edu-header">
+                        <div>
+                            <span class="badge badge-primary">2024 – 2027 (Expected)</span>
+                            <h3>Bachelor of Computer Applications (BCA)</h3>
+                            <p class="edu-college">SMT K. S. Kapashi BCA College, Palitana</p>
+                            <p class="edu-university">Maharaja Krishnakumarsinhji Bhavnagar University</p>
+                        </div>
+                        <div class="edu-icon" aria-hidden="true">🎓</div>
+                    </div>
+                    <p class="edu-desc">
+                        Building a strong foundation in computer science, web development, databases, and software
+                        engineering while applying classroom knowledge to live production web applications.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <p class="section-subtitle">
+                        Have a project, internship, or frontend role in mind? Feel free to reach out!
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info glass-card reveal">
+                        <h3>Contact Information</h3>
+                        <p class="contact-intro">
+                            I'm currently open to frontend development opportunities, collaborations, and AI-web
+                            projects.
+                        </p>
+
+                        <div class="contact-list">
+                            <a href="mailto:mansimakawana67@gmail.com" class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <div>
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-value">mansimakawana67@gmail.com</span>
+                                </div>
+                            </a>
+                            <a href="tel:+919316009175" class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <div>
+                                    <span class="contact-label">Phone</span>
+                                    <span class="contact-value">+91 9316009175</span>
+                                </div>
+                            </a>
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <div>
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Palitana, Gujarat, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="https://www.linkedin.com/in/mansi-makawana-606b6b386" target="_blank"
+                                rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+                            <a href="https://github.com/makawana-mansi" target="_blank" rel="noopener noreferrer"
+                                class="social-btn">GitHub</a>
+                            <a href="https://github.com/makawana-mansi/Interview-Preparation-Quiz-" target="_blank"
+                                rel="noopener noreferrer" class="social-btn">MCQ Quiz Repo</a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass-card reveal" id="contact-form" novalidate>
+                        <h3>Send a Message</h3>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Tell me about your project or opportunity..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
         </section>
     </main>
-    <footer id="footer">
 
-        <h2>Mansi Makawana</h2>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="nav-logo">
+                    <span class="logo-mark">&lt;M/&gt;</span>
+                    <span class="logo-text">Mansi Makawana</span>
+                </a>
+                <p>Frontend Developer &amp; AI Enthusiast</p>
+            </div>
 
-        <p>Frontend Developer | BCA Student</p>
+            <nav class="footer-links" aria-label="Footer Navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
 
-        <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
+            <div class="footer-socials">
+                <a href="https://github.com/makawana-mansi" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub">GitHub</a>
+                <a href="https://www.linkedin.com/in/mansi-makawana-606b6b386" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn">LinkedIn</a>
+                <a href="mailto:mansimakawana67@gmail.com" aria-label="Email">Email</a>
+            </div>
         </div>
-
-        <div class="social-links">
-            <a href="https://github.com/makawana-mansi" target="_blank">💻 GitHub</a>
-
-            <a href="https://www.linkedin.com/in/mansi-makawana-606b6b386" target="_blank">💼 LinkedIn</a>
-
-            <a href="mailto:mansimakawana67@gmail.com">📧 Email</a>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="current-year"></span> Mansi Makawana. All Rights Reserved.</p>
         </div>
-
-        <hr>
-
-        <p class="copyright">
-            © 2026 Mansi Makawana. All Rights Reserved.
-        </p>
-
     </footer>
 
+    <script src="script.js"></script>
 </body>
 
 </html>
