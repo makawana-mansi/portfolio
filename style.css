@@ -1266,17 +1266,36 @@ ul {
     }
 
     .profile-frame {
-        width: 270px;
-        height: 270px;
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .profile-ring,
+    .profile-glow {
+        width: 240px;
+        height: 240px;
+        inset: auto;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
     }
 
     .profile-img {
-        width: 250px;
-        height: 250px;
+        width: 232px;
+        height: 232px;
+        margin-top: 4px;
     }
 
     .floating-chip {
-        display: none;
+        position: static;
+        animation: none;
+        padding: 8px 14px;
+        font-size: 0.8rem;
+        max-width: 100%;
+        justify-content: center;
     }
 
     .about-highlights,
